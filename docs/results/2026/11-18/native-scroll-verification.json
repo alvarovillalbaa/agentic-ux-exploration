@@ -1,0 +1,47 @@
+{
+  "schema": "gen-3660-turn-lab-native-scroll-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "app/page.tsx": "d8b2ab51a222af6b76168de6194a9f5e49c885fabb47418da0d5900d4327f6e0",
+    "app/agent-request.ts": "65c61f514af2f1ebf18456408b8f113dcc448bcf58f9143f321ba8fa9892e4e4",
+    "app/approvals.tsx": "394e761c39098ccdfb0d271441f4f7e3d9336e0de1ed7be0408bc0ec63fd541b",
+    "app/reviewed-drafts.ts": "8808e4150d53ad6d478c4e0759247ed7201c16e821e5f319d0c680d3edf9a11e",
+    "app/style.css": "2b05e0193a086d3c358ca48779f5852c802dce493b2aa180ef288cf2d80cb010",
+    "components/ai-elements/message.tsx": "fb0ba62e7788dd84e435e34669f0ddd92d7e8e1d23c08570cc3bf043f16a60d6",
+    "components/ui/button.tsx": "830ffb513cf813401ce0be042d73b3bd026d4e83a3177eff96bf3e03a3288fca",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb",
+    "test/continuation.test.mjs": "5b92adf4657bf2dff9b8bb6c37cdcb33a62664e3b74760fa7dadf7c93ac6c835"
+  },
+  "fixture": {
+    "scope": "Standalone React client bundle with in-memory browser storage and scripted API replies",
+    "safariVersion": "26.5.2",
+    "rolldownVersion": "1.3.2",
+    "htmlBytes": 216800,
+    "htmlSha256": "be680366b087b96fdedf82b392575b398ba0a8df1c333f002633543bff89e044",
+    "entrySha256": "c8267bd0d6020ad23f25841783163b8535383338dbdfd8b333c09c4a637ea978",
+    "javascriptSha256": "56c49d3922b3c59da59e4a264fac2ae8634482eed1d4682450132ccf7161d2a2",
+    "networkDisallowedByContentSecurityPolicy": true
+  },
+  "observed": [
+    {"action": "Send", "requests": 1, "reply": "Opening section", "requestContextMatched": true},
+    {"action": "PageDown", "trustedBrowserEvent": true, "requests": 2, "reply": "Continuation one", "requestContextMatched": true},
+    {"action": "PageDown", "trustedBrowserEvent": true, "requests": 3, "reply": "Continuation two", "requestContextMatched": true},
+    {"action": "Continue reading", "requests": 4, "reply": "Continuation three", "requestContextMatched": true}
+  ],
+  "checks": {
+    "openingReplyStartedNoContinuation": true,
+    "allFourRepliesVisibleInFinalObservation": true,
+    "readingButtonAvailableAfterFinalReply": true,
+    "fixtureTabClosed": true,
+    "packageTestsPassed": 15,
+    "targetedTypeScriptPassed": true,
+    "liveProviderRequests": 0
+  },
+  "storage": {
+    "freeGiBAtPreflight": 12.7,
+    "requiredGiBAtPreflight": 30.0,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "fixtureRemoved": true
+  },
+  "remainingVerification": ["Browser-to-Next.js HTTP", "Hosted Eve callbacks"]
+}

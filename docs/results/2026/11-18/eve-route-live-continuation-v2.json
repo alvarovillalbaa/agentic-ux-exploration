@@ -1,0 +1,105 @@
+{
+  "eveVersion": "1.0.2",
+  "model": "google/gemini-2.5-flash",
+  "mockRun": false,
+  "routes": [
+    {
+      "kind": "reply",
+      "status": 200,
+      "body": {
+        "text": "Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session."
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually.\nAdditional constraint: Room Juniper\nContinue the draft with my detail: Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session."
+        }
+      ],
+      "sessionId": "f941616d-1bb9-44f5-b363-c34b61ff0c0d",
+      "nativeEveEvents": [
+        "delivery.admitted",
+        "delivery.consumed",
+        "session.started",
+        "turn.started",
+        "model.requested",
+        "model.started",
+        "content.completed",
+        "model.settled",
+        "usage.recorded",
+        "turn.settled",
+        "delivery.settled"
+      ]
+    },
+    {
+      "kind": "continue",
+      "status": 200,
+      "body": {
+        "text": "To ensure a smooth start and efficient check-in, please queue individually at the blue mat located outside Room Juniper. Our team will be there to assist you."
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually.\nAdditional constraint: Room Juniper\nContinue the draft with my detail: Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session."
+        },
+        {
+          "role": "assistant",
+          "content": "Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session."
+        }
+      ],
+      "sessionId": "894263e3-4490-4587-85b8-4026fb9d31f1",
+      "nativeEveEvents": [
+        "delivery.admitted",
+        "delivery.consumed",
+        "session.started",
+        "turn.started",
+        "model.requested",
+        "model.started",
+        "content.completed",
+        "model.settled",
+        "usage.recorded",
+        "turn.settled",
+        "delivery.settled"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "ordinal": 1,
+      "kind": "reply",
+      "model": "google/gemini-2.5-flash",
+      "sessionId": "f941616d-1bb9-44f5-b363-c34b61ff0c0d",
+      "status": 200,
+      "requestSha256": "ffa60e201e1f69706bae377da427f59f8baf0f639a2056a670e43c1c8cf42f1d",
+      "responseSha256": "d0fd04e03c4161b069ad41f90f9b36b105ced5b80236682b4954fc45ceb59112",
+      "generationId": "gen_01M7QES450XY9EB12M8QJHE3WN",
+      "inputTokens": 326,
+      "outputTokens": 232,
+      "gatewayCostNanoUsd": 677800,
+      "providerTextSha256": "e8e0ecbf0425cf069d9880f876d6c92e8c005aa4a0809f5aa710d5c1cdc7022c"
+    },
+    {
+      "ordinal": 2,
+      "kind": "continue",
+      "model": "google/gemini-2.5-flash",
+      "sessionId": "894263e3-4490-4587-85b8-4026fb9d31f1",
+      "status": 200,
+      "requestSha256": "972af098b725929e1c6ea9f96f44fdb77da18792ac10f6cadd35347b58783a68",
+      "responseSha256": "f55e9fdcbe03b326d2ba100a73ffcbda2062e177a9851aa65bd918fe9441d5cb",
+      "generationId": "gen_01M7QES63BH3JS0AFR4RVCD70B",
+      "inputTokens": 369,
+      "outputTokens": 122,
+      "gatewayCostNanoUsd": 415700,
+      "providerTextSha256": "cf980d722eda01afaeed843a62c4d9d91b4f4969e4a3e23b825608da1d145c60"
+    }
+  ],
+  "capturedProviderRequests": 2,
+  "sessionAdapter": "in-process Eve client delivery bridge",
+  "approvalResult": {
+    "exactDraftSha256": "cf980d722eda01afaeed843a62c4d9d91b4f4969e4a3e23b825608da1d145c60",
+    "ownerSelfApproval": "denied",
+    "reviewerWithoutToken": "unavailable",
+    "state": "applied",
+    "savedDrafts": 1
+  },
+  "error": null
+}

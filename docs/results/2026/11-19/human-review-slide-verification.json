@@ -1,0 +1,40 @@
+{
+  "schema": "gen-3660-turn-lab-review-slide-v1",
+  "scope": "Actual Next.js page, approval routes, and browser polling in sandboxed Chrome on loopback. The four answers were seeded fictional text.",
+  "packageChecksPassed": 29,
+  "typeCheckExitCode": 0,
+  "nextVersion": "16.2.9",
+  "native": {
+    "chrome": "157.0.8103.79",
+    "width": 390,
+    "sandboxed": true,
+    "dedicatedSlide": true,
+    "combinedSlideStillHasReview": true,
+    "approvals": {
+      "blocking": "approved",
+      "undo": "cancelled",
+      "auto": "applied",
+      "crossUser": "approved while slide was hidden"
+    },
+    "modelRequests": 0,
+    "pageErrors": 0
+  },
+  "sourceSha256": {
+    "app/page.tsx": "9be06eaac7cce87443992c18465235f1f9718e5ed3e6562b28bcd605ece2dbdb",
+    "app/style.css": "83ba791601d1ad12136dda2764f893f24b352a29c97679dbef172c0f8920faa0",
+    "app/approvals.tsx": "10d81bf8d896fcdc54e533b978ef09162dec65b633a2ae8dc21df0b470520319",
+    "app/api/approval/route.ts": "bcbb1a55ed527a84c9d06e211542ecbf3dc7faeab1c7272bce7f563b1a18598e",
+    "app/api/approval/state.ts": "b40aeb3cddcac31455c93c263d75bfe57c873d84ca56d4da1aaba4f41fa6dfa8",
+    "test/continuation.test.mjs": "9e279694ae6cd336143f2376d127ae9bbd85ffff40d191ad6a073ab9f29ae3e6",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "temporaryHarnessSha256": "773a1ca26c6f0b506abb60a81405fbdb7ea6e830fe8a53223f4aaa5166cd3729",
+  "storage": {
+    "preflightFreeGiB": 12.4,
+    "preflightRequiredGiB": 32,
+    "disposableBuildKiBBeforeTeardown": 52056,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "temporaryCopyRemoved": true,
+    "listenerClosed": true
+  }
+}

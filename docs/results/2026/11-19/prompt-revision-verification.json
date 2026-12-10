@@ -1,0 +1,56 @@
+{
+  "schema": "turn-lab-prompt-revision-verification-v1",
+  "brief": "https://app.notion.com/p/41ba1ee8bd0680e3889dcc61a28a0df5",
+  "sourceInspiration": {
+    "repository": "clous-ai/cloush-frontend",
+    "revision": "652572023edd0fb580f72e61a746d43920f01e2a",
+    "path": "docs/logs/2026/2026-06-18/agent-run-steering-and-rerun.md",
+    "behavior": "An edited user message branches the run. Turn Lab opens a new branch for editing before send and leaves the parent request independent."
+  },
+  "checks": {
+    "node": "26.8.2",
+    "next": "16.2.9",
+    "testCommand": "node --test test/*.test.mjs",
+    "passed": 30,
+    "failed": 0,
+    "typeCheckCommand": "node node_modules/typescript/bin/tsc --noEmit --incremental false",
+    "typeCheckExitCode": 0,
+    "regressionReproducedBeforeChange": true
+  },
+  "native": {
+    "chrome": "157.0.8103.79",
+    "viewportWidth": 390,
+    "sandboxed": true,
+    "showsInCombinedAndDedicatedSlide": true,
+    "combinedPrefillDidNotPreview": true,
+    "prefillFocused": true,
+    "onlyPrecedingMessagesSent": true,
+    "seededParentUnchanged": true,
+    "responseSettledWhileParentVisible": true,
+    "reopenedByParentLinkAfterReload": true,
+    "simulatedAgentRequests": 1,
+    "externalProviderRequests": 0,
+    "pageErrors": 0,
+    "offOriginBrowserRequests": 0
+  },
+  "browserBoundary": "Sandboxed Chrome against the real Next.js loopback app. The browser intercepted the single agent request and returned a scripted reply.",
+  "remainingVerification": "Hosted Eve and live model replies through the current Turn Lab build remain pending.",
+  "sourceSha256": {
+    "app/page.tsx": "eeaddbb77659d67093aa705aebfd97d9650272ceb49a2461ca7cf9b53906714b",
+    "app/agent-request.ts": "3ebd20f9798ff7289e012b680a9df4f70e58f4bf3438dd5aae9df46e89b7aae8",
+    "app/style.css": "83ba791601d1ad12136dda2764f893f24b352a29c97679dbef172c0f8920faa0",
+    "test/continuation.test.mjs": "2af71ec4bdce61a9da36b917d068378aebb27d57ca05f438bb1e4e870b120fd4",
+    "README.md": "7013aea979c5389cdf6564a3eee52d8f577fd000aae5c9c12b3f1660bde25a9c",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "chromeHarnessSha256": "5a5d5dcce73b485bf5aff73ccc01fdd25c078b8f2decb86dcbe2c6f64c4010b4",
+  "exactSourceFilesCompared": 16,
+  "scratchKiB": 51336,
+  "temporaryDevServerStopped": true,
+  "temporaryBuildRemoved": true,
+  "storage": {
+    "freeGiBBeforeRun": 11.4,
+    "requiredGiBIncludingReserve": 32,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  }
+}

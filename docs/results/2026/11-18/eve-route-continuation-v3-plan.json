@@ -1,0 +1,44 @@
+{
+  "workItem": "GEN-3660",
+  "model": "google/gemini-2.5-flash",
+  "kinds": [
+    "continue"
+  ],
+  "outputTokenCap": 512,
+  "maxRequestBytes": 16000,
+  "endpoint": "https://ai-gateway.vercel.sh/v4/ai/language-model",
+  "networkCallsPerKind": 1,
+  "maximumNetworkCalls": 1,
+  "basePrompt": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually.",
+  "filledDetail": "Room Juniper",
+  "expectedRouteInstructions": {
+    "reply": "Answer the most recent request concisely. Use the preceding conversation for context. Cover only what the user requests now. Save any explicitly deferred details for a later turn. Return plain text.",
+    "feedforward": "Return a short preview of how you plan to answer. State two things you will cover and one concrete assumption the user could correct. Do not answer the prompt yet.",
+    "blank": "Draft the first few sentences of your answer, leaving exactly one fillable blank in the form [[USER DETAIL]]. Put the blank where a preference or fact from the user would change the answer. Stop after those sentences.",
+    "continue": "Continue where the most recent assistant response ended. Add one relevant, concrete paragraph without repeating prior material. Prioritize any detail the user explicitly saved for later. Ground the addition in the conversation. Omit unspecified factual details unless the user asks you to invent them."
+  },
+  "mockReplyFixtures": {
+    "feedforward": "I will preview the welcome line and the check-in paragraph. I assume you will provide the room name.",
+    "blank": "The Cedar Workshop opens at 18:30 in [[USER DETAIL]].",
+    "reply": "The Cedar Workshop opens at 18:30 in Room Juniper.",
+    "continue": "Please wait at the blue mat and check in individually."
+  },
+  "sourceSha256": {
+    "app/api/agent/route.ts": "d45491bc6bfeda9570cae91d8c57f57dfac95b5b0286867d5e71e0f1da6c831f",
+    "app/api/approval/route.ts": "bcbb1a55ed527a84c9d06e211542ecbf3dc7faeab1c7272bce7f563b1a18598e",
+    "app/reviewed-drafts.ts": "bcd1f0753f3dd57a148adc7363e80af0e4ccc9f79e8e7c9b5b47d7b27afb03d3",
+    "app/page.tsx": "aeeeed0b81b3b8bcf9837c96bde6568e4d166d882788819879273c41a1e7eeae",
+    "verify.mjs": "1f2606eb727b1343c21f3b2c7c12c7137bdc66aaef1578127cb1dd0f23cc0629",
+    "agent/agent.ts": "b36fe57229db4289ca5115fb362cf56d9ddeb9eb3a610d44a89b59046e196000",
+    ".eve/compile/compiled-agent-manifest.json": "e2b3e8902ee1ad1c2a302262b846af7363a5a19a4afbe57b93c3616f98d1ca33",
+    "test/agent.test.mjs": "949f83f8df029dec6de4860fd28d8115c8540fbee512fd90a8ec6a4e76c7becc"
+  },
+  "expectedHandoff": "Separate requester and reviewer cookie jars. The reviewer sees the exact continuation, requester self-approval is denied, and reviewed draft persistence saves the continuation exactly once.",
+  "parentPlanSha256": "38cd48eb2d8233303641c05e4f2592e901aba34c3f0366552733e58fc07c6baa",
+  "parentResultSha256": "ad3552fce7b070200144e751bd9d36dd3af78db8da6d05efb341b49c2ab78670",
+  "recordedBlank": "Welcome to the Cedar Workshop, starting promptly at 18:30 in [[USER DETAIL]]. We're excited to have you join us for this session.",
+  "requireDeferredQueue": true,
+  "correction": "Retest the same prior conversation with the clarified instruction to omit unspecified factual details. Approve and persist the exact continuation if it uses the supplied queue rule and omits the unsupported location and staffing claims.",
+  "recordedReply": "Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session.",
+  "requireGroundedContinuation": true
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "gen-3660-turn-lab-continuous-scroll-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "app/page.tsx": "d8b2ab51a222af6b76168de6194a9f5e49c885fabb47418da0d5900d4327f6e0",
+    "app/agent-request.ts": "65c61f514af2f1ebf18456408b8f113dcc448bcf58f9143f321ba8fa9892e4e4",
+    "test/continuation.test.mjs": "5b92adf4657bf2dff9b8bb6c37cdcb33a62664e3b74760fa7dadf7c93ac6c835"
+  },
+  "scope": "Current page component transpiled with the installed TypeScript compiler, with simulated window events and controlled agent responses",
+  "regression": {
+    "priorBehavior": "A new wheel gesture after the first continuation produced no second request",
+    "successiveScrollRequests": 4,
+    "buttonRequests": 1,
+    "lastReplyIncludedInTheNextRequest": true,
+    "programmaticScrollWithoutGestureRequests": 0,
+    "heldKeyRequestsAfterFirstContinuation": 0,
+    "sameWheelGestureExtraRequests": 0,
+    "sameTouchSwipeExtraRequests": 0,
+    "buttonDisabledWhileBusy": true,
+    "listenersReleasedOnUnmount": true
+  },
+  "checks": {
+    "packageTestsPassed": 15,
+    "targetedTypeScriptPassed": true,
+    "liveProviderRequests": 0
+  },
+  "remainingVerification": ["Native browser gesture behavior for the updated component", "Browser-to-Next.js HTTP", "Hosted Eve callbacks"]
+}

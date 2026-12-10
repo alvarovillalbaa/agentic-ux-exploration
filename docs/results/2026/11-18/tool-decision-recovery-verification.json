@@ -1,0 +1,33 @@
+{
+  "schema": "gen-3660-turn-lab-tool-decision-recovery-v1",
+  "scope": "Local Next.js agent request handler, installed OpenAI Agents SDK with scripted Responses replies, and Turn Lab component fixture.",
+  "testsPassed": 26,
+  "typeCheck": "./node_modules/.bin/tsc --noEmit --incremental false",
+  "typeCheckExitCode": 0,
+  "recovery": {
+    "route": "A same-origin save decision reached the SDK, then the original browser signal was aborted before the held provider reply completed.",
+    "providerResumptionsForRecoveredDecision": 1,
+    "matchingRetryWhileRunningAndAfterCompletion": "Both returned the original exact draft and agent reply.",
+    "sameIdWithOppositeDecision": 409,
+    "differentDecisionId": 409,
+    "differentOrigin": 403,
+    "legacyDuplicate": 409,
+    "component": "The original decision was written before dispatch. A reopened conversation could retry it after a lost reply and a simulated gateway error, then showed one saved draft.",
+    "retention": "The running app keeps up to 64 receipts for up to ten minutes after the decision finishes."
+  },
+  "sourceSha256": {
+    "app/page.tsx": "cc1938c32d79747029435102a1341ed5465364df02ee585d7242fdab31ae9d1f",
+    "app/api/agent/route.ts": "e694bbe88d63aff2f57448b79656c4457aabdf32bb489ab266fc80b7bdbd4ade",
+    "test/agent.test.mjs": "16b19c20c3371cea4bf01b482d2df440b068e951ee1cc876f56749f2eea8aa89",
+    "test/continuation.test.mjs": "3d2bdd5d302f0200e1794e474bbf09f42a49066b707bc4384ff911ff5a909969",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "storage": {
+    "preflightFreeGiB": 11.7,
+    "preflightRequiredGiB": 30.0,
+    "scope": "Used installed runtimes and dependencies. TypeScript emitted neither build files nor an incremental cache.",
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "externalProviderRequests": 0,
+  "remainingVerification": ["Browser-to-Next.js HTTP for the current build", "Hosted Eve callback"]
+}

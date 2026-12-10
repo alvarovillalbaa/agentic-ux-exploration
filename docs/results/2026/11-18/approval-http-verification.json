@@ -1,0 +1,56 @@
+{
+  "project": "Turn Lab",
+  "task": "GEN-3660",
+  "date": "2026-11-18",
+  "node": "26.8.2",
+  "next": "16.2.9",
+  "method": "Node HTTP client and server parsed both directions over paired in-memory streams. Next.js NodeNextRequest, NextRequestAdapter, AppRouteRouteModule and sendResponse ran the actual approval route.",
+  "localAddress": {
+    "serverMetadataOrigin": "http://127.0.0.1:3000",
+    "previousDocumentedBrowserOrigin": "http://127.0.0.1:3000",
+    "previousOriginCreateStatus": 403,
+    "documentedBrowserOrigin": "http://localhost:3000",
+    "documentedOriginCreateStatus": 201,
+    "cause": "NextURL maps the loopback IP to localhost. The handler compares the submitted origin to the resulting URL origin."
+  },
+  "observed": {
+    "foreignOrigin": 403,
+    "blankDraft": 400,
+    "requesterSelfApproval": 403,
+    "readWithoutInvite": 404,
+    "invitedReviewerRead": 200,
+    "reviewerApproval": 200,
+    "repeatApproval": 409,
+    "cookieAttributes": ["Path=/", "Max-Age=43200", "HttpOnly", "SameSite=strict"],
+    "distinctRequesterAndReviewerCookies": true,
+    "reviewResponseCacheControl": "no-store",
+    "exactDraftVisibleToReviewer": true,
+    "reviewTokenOmittedFromReviewerResponse": true,
+    "requesterDraftSaves": 1,
+    "reviewerDraftSaves": 0,
+    "concurrentDecisions": [200, 409],
+    "settledReviewsRecoverableAfterTabStorageLoss": true
+  },
+  "sourceSha256": {
+    "app/api/approval/route.ts": "bcbb1a55ed527a84c9d06e211542ecbf3dc7faeab1c7272bce7f563b1a18598e",
+    "app/api/approval/state.ts": "b40aeb3cddcac31455c93c263d75bfe57c873d84ca56d4da1aaba4f41fa6dfa8",
+    "app/reviewed-drafts.ts": "8808e4150d53ad6d478c4e0759247ed7201c16e821e5f319d0c680d3edf9a11e",
+    "test/approval.test.mjs": "1d3bf0722755b8bc8bc48256c908a0d45decffc1e69fa0f3e3395a17c9b77e4b",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "checks": {
+    "packageTestsPassed": 15,
+    "providerRequests": 0,
+    "listeningSockets": 0,
+    "dependencyInstalls": 0,
+    "builds": 0,
+    "temporaryFiles": 0
+  },
+  "storage": {
+    "freeGiB": 18.0,
+    "requiredGiB": 30.0,
+    "standingLabException": "2026-11-17",
+    "scope": "In-memory HTTP tests with installed dependencies and this receipt. Both stream endpoints were destroyed after each request."
+  },
+  "remainingVerification": ["Browser-to-Next.js HTTP on a listening server", "Hosted Eve callbacks"]
+}

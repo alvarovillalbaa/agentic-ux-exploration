@@ -1,0 +1,79 @@
+{
+  "workItem": "GEN-3660",
+  "attempts": [
+    {
+      "planFile": "eve-route-live-plan.json",
+      "planSha256": "150ae96de5efb3f5a6fb3d991d2204be16b98613a082ab1343b0a8c780cb1f0b",
+      "resultFile": "eve-route-live-initial.json",
+      "resultSha256": "3a3f6db2992d4ddfd17e3805d1f7cfa223979f02852eabc3038980a06056d2bf",
+      "offlineFixtureSha256": "66bda3197cba722459da13ec0e783ed913aabb3d7950eab813cd037df5545f5e",
+      "offlineProviderRequests": 0,
+      "publicRouteStatuses": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "planFile": "eve-route-continuation-v2-plan.json",
+      "planSha256": "38cd48eb2d8233303641c05e4f2592e901aba34c3f0366552733e58fc07c6baa",
+      "resultFile": "eve-route-live-continuation-v2.json",
+      "resultSha256": "ad3552fce7b070200144e751bd9d36dd3af78db8da6d05efb341b49c2ab78670",
+      "offlineFixtureSha256": "556dcca9323daecf88a53b24bf36be47fa60c1ebafdecb5ff2a5aa3e10bac926",
+      "offlineProviderRequests": 0,
+      "publicRouteStatuses": [
+        200,
+        200
+      ]
+    },
+    {
+      "planFile": "eve-route-continuation-v3-plan.json",
+      "planSha256": "2e7335e1767d7aa8a22934fbe4c1c879df9a0bb964eeec589d7e852ece9faff7",
+      "resultFile": "eve-route-live-continuation-v3.json",
+      "resultSha256": "656b12922d62c1f9af16fcbe76c2d251641232fbaf6dd22b485b38c1d3741db2",
+      "offlineFixtureSha256": "85f3369f901443fdcd80eb9e60bd1761613be44bbbe441957cc5ef57ad3f7796",
+      "offlineProviderRequests": 0,
+      "publicRouteStatuses": [
+        200
+      ]
+    }
+  ],
+  "distinctProviderReplies": 7,
+  "usage": {
+    "inputTokens": 2292,
+    "outputTokens": 1315,
+    "gatewayCostNanoUsd": 3975100
+  },
+  "observedCases": {
+    "preview": "two preview topics and a correctable tone assumption",
+    "blank": "one placeholder",
+    "initialReply": "supplied queue content early",
+    "v2Reply": "kept queue for the next turn",
+    "v2Continuation": "used the queue rule and added an unsupported mat location and staffing promise",
+    "v3Continuation": "used the queue rule and again invented a mat location and staffing"
+  },
+  "approvedExample": {
+    "exactDraftSha256": "cf980d722eda01afaeed843a62c4d9d91b4f4969e4a3e23b825608da1d145c60",
+    "ownerSelfApproval": "denied",
+    "reviewerWithoutToken": "unavailable",
+    "state": "applied",
+    "savedDrafts": 1
+  },
+  "cancelledExample": {
+    "planSha256": "1bcd5378f4c6ad7ee7f1eeef89108646b1649b279b134afa8a4a1393b93ceb76",
+    "fixtureSha256": "7e202bbce5fbafbd63d6feb5a948c18c67ad937ce4a85e7985440105404dcc05",
+    "providerRequests": 0,
+    "exactDraftSha256": "6546b8bb8af13902d18700695af83eb5f1fe8c26594ed0172eb7c884d2f85e51",
+    "ownerSelfApproval": "denied",
+    "reviewerWithoutToken": "unavailable",
+    "state": "cancelled",
+    "savedDrafts": 0
+  },
+  "routeTestsPassed": 9,
+  "locallyCompiledEve": {
+    "errors": 0,
+    "warnings": 1
+  },
+  "boundary": "Actual Next.js request handlers and Eve Client. Local in-process delivery bridge, actual compiled Eve model and content events, native Gateway inference. Hosted Eve HTTP and browser-to-server flow remain unverified."
+}

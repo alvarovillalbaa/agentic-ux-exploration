@@ -1,0 +1,11 @@
+# Turn Lab review concurrency
+
+The previous client saved the entire browser-local draft list on each update. Two views that loaded the same starting list could each save their own approved answer and overwrite the other's entry. Turn Lab now gives each approved answer a storage key, merges drafts by answer ID, and continues to read the original list. It subscribes to browser storage events for changes from another view.
+
+The in-process Next.js route received simultaneous reviewer approval and requester cancellation from separate cookie jars. One returned HTTP 200 and one returned HTTP 409. Both actors then read the same terminal state. The requester could add the exact draft only if approval won. A shared-storage regression fixture confirmed that distinct saves persist, duplicate saves are idempotent, and a cancelled or reviewer-only record cannot write a draft.
+
+The bundled review component saved two fictional answers in two already-open Safari views sharing local storage within one private window. Both saves used the Auto control and stubbed approval responses. Reloading both views recovered both new answers and the original draft restored from the legacy list. Private file tabs opened independently had separate storage. A separate probe showed that Safari's file fixture shared values across the two frame documents but delivered no native storage event, so automatic synchronization under HTTP remains unchecked.
+
+All eight targeted tests passed with provider credentials unset. The targeted TypeScript checks passed. The components in the Safari fixture had source SHA-256 hashes `a2a0e11da7017d5f1b83fcf1051925e55386c39b0a1c50cc05df063fe03e3838` and `bcd1f0753f3dd57a148adc7363e80af0e4ccc9f79e8e7c9b5b47d7b27afb03d3`. The bundler replaced only the two application storage key names to isolate the scratch data. The two-view HTML hash was `527667582b0d034b7aefc0fa891f47ba8706436c840a7fd4803b01b7b6c0001e`.
+
+Storage Guard measured 16.1 GiB free against 34.0 GiB required. The standing LAB exception covered 1,648,674 bytes of local fixtures using existing dependencies. All four scratch files were removed. After the private test window close command, the Safari automation reported no available window and then timed out. [Standing LAB exception](../../../../../lab/docs/runbooks/lab-storage-exceptions.md)

@@ -1,0 +1,52 @@
+{
+  "schema": "gen-3660-turn-lab-native-http-v1",
+  "scope": "Sandboxed Chrome, the current Next.js development server on loopback, an intercepted Responses API transport, and a second loopback listener for scripted Eve session and stream responses.",
+  "browserVersion": "157.0.8103.79",
+  "nextVersion": "16.2.9",
+  "packageTestsPassed": 26,
+  "typeCheckExitCode": 0,
+  "nativeChecks": {
+    "dynamicPromptFields": true,
+    "feedforward": true,
+    "filledBlank": true,
+    "continuation": true,
+    "branchInheritsPriorReply": true,
+    "blockingApproved": true,
+    "undoCancelled": true,
+    "undoAppliedAfterDeadline": true,
+    "crossUserOwnerAndReviewerSeparate": true,
+    "crossUserApprovalObservedByRequester": true,
+    "autoApproved": true,
+    "savedReviewedDrafts": 4,
+    "droppedToolDecisionResponses": 1,
+    "recoveredToolDecisionAfterReload": true,
+    "toolResumptions": 1,
+    "scriptedOpenAIRequests": 12,
+    "eveLoopbackSessions": 1,
+    "eveLoopbackStreams": 1
+  },
+  "initialProbe": "Development reloads interrupted the requester page before it could observe a separate reviewer's decision. Warming both route handlers before browser navigation avoided reloads during review. The final run checked that the requester stayed on the same page through approval and countdown settlement.",
+  "sourceSha256": {
+    "app/page.tsx": "cc1938c32d79747029435102a1341ed5465364df02ee585d7242fdab31ae9d1f",
+    "app/approvals.tsx": "10d81bf8d896fcdc54e533b978ef09162dec65b633a2ae8dc21df0b470520319",
+    "app/agent-request.ts": "3ebd20f9798ff7289e012b680a9df4f70e58f4bf3438dd5aae9df46e89b7aae8",
+    "app/reviewed-drafts.ts": "c73b40e905a95dea074eaadc1bbbdaec64e32765280ced49a5b18df457525ce0",
+    "app/api/agent/route.ts": "e694bbe88d63aff2f57448b79656c4457aabdf32bb489ab266fc80b7bdbd4ade",
+    "app/api/approval/route.ts": "bcbb1a55ed527a84c9d06e211542ecbf3dc7faeab1c7272bce7f563b1a18598e",
+    "app/api/approval/state.ts": "b40aeb3cddcac31455c93c263d75bfe57c873d84ca56d4da1aaba4f41fa6dfa8",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "fixtureSha256": {
+    "browserHarness": "a27e67b7e4218079f7bc5d8dc64852c263b3318363e1ff4e9b891e169f8317e0",
+    "providerPreload": "96f5f8650bcee6210555d47454aa7144303d4e195d77cd1cdc8332a11c377d77"
+  },
+  "storage": {
+    "preflightFreeGiB": 13.7,
+    "preflightRequiredGiB": 32.0,
+    "disposableCopyBeforeTeardownKiB": 52360,
+    "scope": "Used the installed dependencies from a disposable source copy. Closed both local servers and Chrome and removed the copy and its development build.",
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "externalProviderRequests": 0,
+  "remainingVerification": ["Hosted Eve callback on an approved endpoint"]
+}

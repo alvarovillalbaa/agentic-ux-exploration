@@ -1,0 +1,41 @@
+{
+  "schema": "gen-3660-inline-answer-review-v1",
+  "scope": "Turn Lab page and approval component fixtures, with the actual approval route through installed Next.js adapters and in-memory HTTP streams.",
+  "testsPassed": 25,
+  "typescriptPassed": true,
+  "reviewEntry": {
+    "opensFromCompletedAssistantAnswer": true,
+    "exactMessageIdAndTextPassedToReview": true,
+    "panelHiddenInOtherBranches": true,
+    "activePaneKeyStableAcrossBranches": true,
+    "returnToParentRestoresItsSelectedDraft": true,
+    "closeReturnsFocusToTheSelectedAnswerControl": true,
+    "sharedLinkRendersReviewerPanelWithoutAnOwnerDraft": true
+  },
+  "approvalRoute": {
+    "blockingRequiredExplicitApproval": true,
+    "undoDeadlineSettledWhilePanelWasHidden": true,
+    "crossUserAcceptedSeparateReviewer": true,
+    "autoAppliedOnCreation": true,
+    "allFourModesSavedVerbatimMultilineDraftsExactlyOnce": true,
+    "externalProviderRequests": 0
+  },
+  "sourceSha256": {
+    "app/page.tsx": "9dca3b8b54e7eeba8955195de9f58a2c254353c42788b9f474feab6f44eb7ce7",
+    "app/approvals.tsx": "10d81bf8d896fcdc54e533b978ef09162dec65b633a2ae8dc21df0b470520319",
+    "app/style.css": "31d31b58e6962949aab3ba4442817fda0cda95f0e02e6a79df2315f26a9bb023",
+    "app/api/approval/route.ts": "bcbb1a55ed527a84c9d06e211542ecbf3dc7faeab1c7272bce7f563b1a18598e",
+    "app/api/approval/state.ts": "b40aeb3cddcac31455c93c263d75bfe57c873d84ca56d4da1aaba4f41fa6dfa8",
+    "app/reviewed-drafts.ts": "c73b40e905a95dea074eaadc1bbbdaec64e32765280ced49a5b18df457525ce0",
+    "test/approval.test.mjs": "412f9a6a5a293f4813a99f4f7e83ff0bcf79e0395098be6a4da6d4a6c5bef913",
+    "test/continuation.test.mjs": "9bf328e23ade5b91e1f177354b427b74177cc97e6d23637587c5ef606d9bcced",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "storage": {
+    "preflightFreeGiB": 13.1,
+    "preflightRequiredGiB": 30.0,
+    "scope": "Reused the installed Next.js and TypeScript packages. Fixtures, mock clocks, and HTTP streams were in memory. TypeScript wrote no output.",
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "remainingVerification": ["Open and close the inline panel in a native browser against the running Next.js app", "Hosted Eve callbacks"]
+}

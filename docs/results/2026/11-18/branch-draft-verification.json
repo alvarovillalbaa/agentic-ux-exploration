@@ -1,0 +1,48 @@
+{
+  "schema": "gen-3660-turn-lab-branch-drafts-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "app/page.tsx": "7627ef76fe400bc2c90c4c9c48a17101642888848e79ec3c92b90b08cec7b2a8",
+    "app/style.css": "2b05e0193a086d3c358ca48779f5852c802dce493b2aa180ef288cf2d80cb010",
+    "app/approvals.tsx": "a2a0e11da7017d5f1b83fcf1051925e55386c39b0a1c50cc05df063fe03e3838",
+    "app/reviewed-drafts.ts": "bcd1f0753f3dd57a148adc7363e80af0e4ccc9f79e8e7c9b5b47d7b27afb03d3",
+    "components/ai-elements/message.tsx": "fb0ba62e7788dd84e435e34669f0ddd92d7e8e1d23c08570cc3bf043f16a60d6",
+    "components/ui/button.tsx": "830ffb513cf813401ce0be042d73b3bd026d4e83a3177eff96bf3e03a3288fca",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "safari": {
+    "fixtureSha256": "a9ef99b83f2455cd51581195cf4ddf0503f720465b929b737a9094b344584652",
+    "fixtureEntrySha256": "b12e28114323957c7b9cc53b3863334d408e19117b99cb09844d0c726830cf62",
+    "bundler": "Rolldown 1.3.2",
+    "fixtureBytes": 217191,
+    "fixture": "Bundled production React components with scripted provider responses and an in-memory browser storage adapter",
+    "passed": true,
+    "observations": [
+      "A selection inside the source answer prefilled the child and excluded replies after the fork.",
+      "Returning to the parent and choosing the child restored separate unsent composer drafts.",
+      "An identical phrase selected outside the answer created a nested branch with an empty draft.",
+      "The nested request contained the inherited prefix and its own prompt.",
+      "After navigation, the completed reply was stored in the originating branch only.",
+      "Authored text was preserved as a wording source and the assistant excerpt was excluded."
+    ],
+    "scriptedRequests": 2,
+    "networkRequests": 0,
+    "tabClosed": true
+  },
+  "automatedVerification": {
+    "packageTestsPassed": 10,
+    "providerKeysUnset": true,
+    "typescriptCheckPassed": true
+  },
+  "storage": {
+    "freeGiB": 16.8,
+    "requiredGiB": 34.0,
+    "standingException": "../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scratchBytesBeforeRemoval": 224864,
+    "scratchRemoved": true
+  },
+  "pendingVerification": [
+    "Browser-to-Next.js HTTP",
+    "Approved hosted Eve callbacks"
+  ]
+}

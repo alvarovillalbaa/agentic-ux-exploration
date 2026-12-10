@@ -1,0 +1,144 @@
+{
+  "schema": "turn-lab-compiled-eve-interaction-verification-v1",
+  "scope": "Current Turn Lab HTTP handler through a temporary native Eve node-middleware build; scripted Gateway event streams.",
+  "node": "26.8.2",
+  "eve": "1.0.2",
+  "scriptedModel": "google/gemini-4-hydrogen",
+  "checks": {
+    "turnLab": 31,
+    "multiAgentArchitectures": 30,
+    "typeScriptExitCode": 0,
+    "failed": 0,
+    "skipped": 0
+  },
+  "turnLabCases": [
+    {
+      "name": "source excerpt",
+      "kind": "continue",
+      "status": 200
+    },
+    {
+      "name": "unsupported excerpt",
+      "kind": "continue",
+      "status": 422
+    },
+    {
+      "name": "explicit blank",
+      "kind": "blank",
+      "status": 200
+    },
+    {
+      "name": "malformed explicit blank",
+      "kind": "blank",
+      "status": 422
+    },
+    {
+      "name": "edited draft preview",
+      "kind": "feedforward",
+      "status": 200
+    },
+    {
+      "name": "edited draft reply",
+      "kind": "interactive",
+      "status": 200
+    },
+    {
+      "name": "malformed interactive reply",
+      "kind": "interactive",
+      "status": 422
+    },
+    {
+      "name": "malformed completion",
+      "kind": "complete",
+      "status": 422
+    },
+    {
+      "name": "completion retry",
+      "kind": "complete",
+      "status": 200
+    }
+  ],
+  "toolDecisions": [
+    {
+      "kind": "reply",
+      "approved": true,
+      "savedExactDraft": true,
+      "retriedWithoutAnotherModelStep": true,
+      "conflictingDecisionRejected": true
+    },
+    {
+      "kind": "interactive",
+      "approved": false,
+      "savedExactDraft": false,
+      "retriedWithoutAnotherModelStep": true,
+      "conflictingDecisionRejected": true
+    }
+  ],
+  "researchActor": {
+    "reply": {
+      "remaining": 75
+    },
+    "usageRecords": 3,
+    "completedCapabilities": [
+      {
+        "name": "reconciliation",
+        "kind": "skill"
+      },
+      {
+        "name": "read_evidence",
+        "kind": "tool",
+        "evidenceId": "adjustment"
+      }
+    ]
+  },
+  "callbackEvents": 57,
+  "routeCounts": {
+    "GET /eve/v1/health 200": 1,
+    "HEAD /.well-known/workflow/v1/flow health 200": 1,
+    "POST /eve/v1/session 401": 1,
+    "POST /eve/v1/session 202": 12,
+    "POST /.well-known/workflow/v1/flow 200": 24,
+    "GET /eve/v1/session/:sessionId/stream 200": 15,
+    "POST /eve/v1/session/wrun_01M7SWFFW1FPCARS8013RHW68R 202": 1,
+    "POST /.well-known/workflow/v1/flow undefined": 1,
+    "POST /eve/v1/session/wrun_01M7SWFG1CAQ64YEE22ZV356E9 202": 1
+  },
+  "scriptedModelSteps": [
+    "eve__skill",
+    "read_evidence",
+    "eve__reply",
+    "turn-lab-continue",
+    "turn-lab-continue",
+    "turn-lab-blank",
+    "turn-lab-blank",
+    "turn-lab-feedforward",
+    "turn-lab-interactive",
+    "turn-lab-interactive",
+    "turn-lab-complete",
+    "turn-lab-complete",
+    "request-draft-approval",
+    "resume-approved-draft",
+    "request-draft-approval",
+    "resume-declined-draft"
+  ],
+  "unauthenticatedProductionStatus": 401,
+  "attemptedUnexpectedFetches": [],
+  "providerNetworkRequests": 0,
+  "sourceSha256": {
+    "multi-agent-architectures/bin/verify-eve-callback.mjs": "6a654f0a2747ba699ac34e38073c1b292cbe0d6a7e09727325620f3688c46ca2",
+    "multi-agent-architectures/agent/agent.ts": "b36fe57229db4289ca5115fb362cf56d9ddeb9eb3a610d44a89b59046e196000",
+    "multi-agent-architectures/agent/instructions/actor.ts": "10000ac21dfa582008e5445022b712d980f182ec1b52ca492dfed5e4a8b93a41",
+    "multi-agent-architectures/agent/tools/save_workspace_draft.ts": "28d2809dabb974d374926e82f7e9353e744165fd6df48ea47558a8a93076621d",
+    "multi-agent-architectures/src/eve-actor.mjs": "ed7d5c5c195bb7b082c8498e5d217f282bd612ebfcffb3e812deb9a764facade",
+    "agentic-ux-exploration/app/api/agent/route.ts": "0e79fb0888c97f646ee89b41caa72cdc6a81d4cd750e93df9fee9b96d303fde0",
+    "agentic-ux-exploration/app/page.tsx": "2e2637d92b2129074984016b5a042b52e32d8c35fa05da901efe4e473177fd6b"
+  },
+  "storage": {
+    "freeGiBBeforeChecks": 14.9,
+    "requiredGiBIncludingReserve": 31,
+    "disposableKiB": 19496,
+    "disposableBuildRemoved": true,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "remainingVerification": "Current Turn Lab callbacks and draft approval on an approved hosted Eve endpoint."
+}

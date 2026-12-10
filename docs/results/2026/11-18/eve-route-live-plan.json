@@ -1,0 +1,39 @@
+{
+  "workItem": "GEN-3660",
+  "model": "google/gemini-2.5-flash",
+  "kinds": [
+    "feedforward",
+    "blank",
+    "reply",
+    "continue"
+  ],
+  "outputTokenCap": 512,
+  "maxRequestBytes": 16000,
+  "endpoint": "https://ai-gateway.vercel.sh/v4/ai/language-model",
+  "networkCallsPerKind": 1,
+  "maximumNetworkCalls": 4,
+  "basePrompt": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually.",
+  "filledDetail": "Room Juniper",
+  "expectedRouteInstructions": {
+    "reply": "Answer the most recent request concisely. Use the preceding conversation for context. Return plain text.",
+    "feedforward": "Return a short preview of how you plan to answer. State two things you will cover and one concrete assumption the user could correct. Do not answer the prompt yet.",
+    "blank": "Draft the first few sentences of your answer, leaving exactly one fillable blank in the form [[USER DETAIL]]. Put the blank where a preference or fact from the user would change the answer. Stop after those sentences.",
+    "continue": "Continue where the most recent assistant response ended. Add one relevant, concrete paragraph without repeating prior material."
+  },
+  "mockReplyFixtures": {
+    "feedforward": "I will preview the welcome line and the check-in paragraph. I assume you will provide the room name.",
+    "blank": "The Cedar Workshop opens at 18:30 in [[USER DETAIL]].",
+    "reply": "The Cedar Workshop opens at 18:30 in Room Juniper.",
+    "continue": "Please wait at the blue mat and check in individually."
+  },
+  "sourceSha256": {
+    "app/api/agent/route.ts": "84c75b023e08a662632bf22a377848f7e8ee46748715923acfd225e9c69a0289",
+    "app/api/approval/route.ts": "bcbb1a55ed527a84c9d06e211542ecbf3dc7faeab1c7272bce7f563b1a18598e",
+    "app/reviewed-drafts.ts": "bcd1f0753f3dd57a148adc7363e80af0e4ccc9f79e8e7c9b5b47d7b27afb03d3",
+    "app/page.tsx": "aeeeed0b81b3b8bcf9837c96bde6568e4d166d882788819879273c41a1e7eeae",
+    "verify.mjs": "6244b1971ccb91bd7cd26bd75a0eb30e4b89d72610a7000b8f01b7cfe757c581",
+    "agent/agent.ts": "b36fe57229db4289ca5115fb362cf56d9ddeb9eb3a610d44a89b59046e196000",
+    ".eve/compile/compiled-agent-manifest.json": "e2b3e8902ee1ad1c2a302262b846af7363a5a19a4afbe57b93c3616f98d1ca33"
+  },
+  "expectedHandoff": "Separate requester and reviewer cookie jars. The reviewer sees the exact continuation, requester self-approval is denied, and reviewed draft persistence saves the continuation exactly once."
+}

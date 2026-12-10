@@ -1,0 +1,53 @@
+{
+  "schema": "turn-lab-branch-tab-reload-v1",
+  "boundary": "current React components in sandboxed Chrome on loopback with a scripted agent route",
+  "beforeChange": {
+    "restoredExploration": "All interactions",
+    "selectedBeforeReload": "Intra-turn",
+    "componentRegressionFailed": true
+  },
+  "packageChecksPassed": 32,
+  "typescriptPassed": true,
+  "sharedReviewPanelOpenedAndLeftTabDraftIntact": true,
+  "native": {
+    "browser": "157.0.8103.79",
+    "sandbox": true,
+    "bundleBytes": 632425,
+    "journeys": [
+      {
+        "width": 1280,
+        "branchRestored": true,
+        "providerRestored": true,
+        "editedFieldRestored": true,
+        "parentBlankRestored": true,
+        "reloadAgentRequests": 0,
+        "previewMatchedSendAfterEdit": true,
+        "submittedDraftCleared": true
+      },
+      {
+        "width": 390,
+        "branchRestored": true,
+        "providerRestored": true,
+        "editedFieldRestored": true,
+        "parentBlankRestored": true,
+        "reloadAgentRequests": 0,
+        "previewMatchedSendAfterEdit": true,
+        "submittedDraftCleared": true
+      }
+    ],
+    "providerNetworkRequests": 0
+  },
+  "sourceSha256": {
+    "app/page.tsx": "75ea4ed477000d3c30e0e3c8b257cf13bd5671dde5e3cb35346b4e37e1034f9a",
+    "app/agent-request.ts": "3ebd20f9798ff7289e012b680a9df4f70e58f4bf3438dd5aae9df46e89b7aae8",
+    "app/composer-intent.ts": "6268aa8f3ecd46a1acb35cb71b3971fb9c574c9adcbeafc9d744a651c381216b",
+    "app/style.css": "83ba791601d1ad12136dda2764f893f24b352a29c97679dbef172c0f8920faa0",
+    "test/continuation.test.mjs": "8862b5cf3a796e8f5c08ba70f2f6136218f716d9a7a9c1256a088749cafdc75d"
+  },
+  "storage": {
+    "freeGib": 13.6,
+    "requiredGib": 30.1,
+    "temporaryBundleRemoved": true,
+    "exception": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  }
+}

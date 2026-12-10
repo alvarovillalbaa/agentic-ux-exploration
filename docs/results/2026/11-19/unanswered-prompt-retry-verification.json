@@ -1,0 +1,60 @@
+{
+  "schema": "turn-lab-unanswered-prompt-retry-v1",
+  "boundary": "Current Turn Lab React page in sandboxed Chrome against a scripted local agent route",
+  "baseline": {
+    "packageRegressionFailed": true,
+    "failure": "The unanswered prompt had no retry action."
+  },
+  "verification": {
+    "packageTestsPassed": 33,
+    "typescriptPassed": true,
+    "duplicateClickSentOneRequest": true,
+    "completedTurnKeptOnePrompt": true,
+    "sourceSha256": {
+      "app/page.tsx": "b22808b9221b8eb0747faee73b8d7ffad63c6b0015de1664e83f5e31f870c06b",
+      "test/continuation.test.mjs": "e26bc3ba7170dde1873876edeed31e1fe307cabb4ef3a5794b2b3d5c4a8df665"
+    }
+  },
+  "native": {
+    "browser": "157.0.8103.79",
+    "sandbox": true,
+    "bundleBytes": 541755,
+    "verifiedJourneys": [
+      {
+        "width": 1280,
+        "trigger": "provider-error",
+        "requestsSentByReload": 0,
+        "retryCalls": 1,
+        "originalRequestModeRetained": true,
+        "editedPromptRetained": true,
+        "switchedProvider": true,
+        "insertedUserTurns": 1,
+        "otherDraftPreserved": true,
+        "parentUnchanged": true,
+        "inlineBlankRestoredByRetry": true
+      },
+      {
+        "width": 390,
+        "trigger": "cancelled",
+        "requestsSentByReload": 0,
+        "retryCalls": 1,
+        "originalRequestModeRetained": true,
+        "editedPromptRetained": true,
+        "switchedProvider": true,
+        "insertedUserTurns": 1,
+        "otherDraftPreserved": true,
+        "parentUnchanged": true,
+        "inlineBlankRestoredByRetry": true
+      }
+    ],
+    "providerNetworkRequests": 0,
+    "scratchRemoved": true
+  },
+  "storage": {
+    "freeGiB": 11.6,
+    "requiredGiB": 30.1,
+    "scratchLimitGiB": 0.15,
+    "scratchRemoved": true,
+    "standingAuthorization": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  }
+}

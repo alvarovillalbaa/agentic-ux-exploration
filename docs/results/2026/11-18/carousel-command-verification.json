@@ -1,0 +1,57 @@
+{
+  "schema": "gen-3660-turn-lab-carousel-command-v1",
+  "project": "Turn Lab",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "app/page.tsx": "3b884cfba78955bdfdc90ce80fb7019eef031748c10202d3f65cec1170907a71",
+    "app/agent-request.ts": "65c61f514af2f1ebf18456408b8f113dcc448bcf58f9143f321ba8fa9892e4e4",
+    "app/approvals.tsx": "394e761c39098ccdfb0d271441f4f7e3d9336e0de1ed7be0408bc0ec63fd541b",
+    "app/reviewed-drafts.ts": "8808e4150d53ad6d478c4e0759247ed7201c16e821e5f319d0c680d3edf9a11e",
+    "app/style.css": "2b05e0193a086d3c358ca48779f5852c802dce493b2aa180ef288cf2d80cb010",
+    "components/ai-elements/message.tsx": "fb0ba62e7788dd84e435e34669f0ddd92d7e8e1d23c08570cc3bf043f16a60d6",
+    "components/ui/button.tsx": "830ffb513cf813401ce0be042d73b3bd026d4e83a3177eff96bf3e03a3288fca",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb",
+    "test/continuation.test.mjs": "4624363c7a3b2553ac5507db1335742750f433e80e3d8195794b2302479520c2"
+  },
+  "before": {
+    "barePlanEnabledSend": true
+  },
+  "nativeSafari": {
+    "scope": "Current React page bundled independently with scripted API replies and in-memory browser storage.",
+    "safariVersion": "26.5.2",
+    "rolldownVersion": "1.3.2",
+    "htmlBytes": 215772,
+    "htmlSha256": "c1a72820e2909d59fb66cbb74f0f2ca34124f08e115c1be75274939467665e3a",
+    "entrySha256": "dabb9ac306913c18c4be1332b677198cc52ca4919e6da11dc7249b809b3226a1",
+    "bundleSha256": "c49902fac8b3353e5b2d92a441ea27e083c6494d8e959e731c390bddcb237f0c",
+    "networkDisallowedByCsp": true,
+    "observations": [
+      { "slide": "Dynamic prompt", "input": "/plan", "sendDisabled": true, "requestCount": 0 },
+      { "slide": "Dynamic prompt", "input": "/plan Keep the garden entrance clear.", "requestCount": 1, "sent": "Give a prioritized plan with a concrete first step. Keep the garden entrance clear." },
+      { "slide": "Dynamic prompt", "input": "/planter upkeep", "requestCount": 2, "sent": "/planter upkeep" },
+      { "slide": "Intra-turn", "input": "/compare two gate designs", "requestCount": 3, "sent": "/compare two gate designs" }
+    ],
+    "fixtureTabClosed": true
+  },
+  "componentTests": {
+    "allSixSlidesExercised": true,
+    "bareCommandProducesNoRequest": true,
+    "bothDynamicCommandsFrameTheRequest": true,
+    "wordingSourcesContainOnlyAuthoredTextForDynamicCommands": true,
+    "scrollGesturesOutsideEnabledSlidesProduceNoRequest": true,
+    "latestAnswerPassedToHumanReview": true
+  },
+  "checks": {
+    "packageTestsPassed": 16,
+    "targetedTypeScriptPassed": true,
+    "liveProviderRequests": 0
+  },
+  "storage": {
+    "freeGiBAtPreflight": 16.7,
+    "requiredGiBAtPreflight": 30.0,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "fixtureBytesBeforeTeardown": 217258,
+    "fixtureRemoved": true
+  },
+  "remainingVerification": ["Browser-to-Next.js HTTP", "Hosted Eve callbacks"]
+}

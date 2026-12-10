@@ -1,0 +1,37 @@
+{
+  "schema": "gen-3660-turn-lab-branch-request-verification-v1",
+  "notionBriefRevision": "2026-11-18T19:22:31.692Z",
+  "scope": "Current Turn Lab page and split branch canvas using an in-memory component fixture with controlled response order.",
+  "branchFixture": {
+    "nestedDepth": 2,
+    "initialIndependentInFlightRequests": 2,
+    "childCompletedBeforePendingParent": true,
+    "duplicateForegroundSubmissionSuppressedInSameThread": true,
+    "nestedCancellationIgnoredLateReply": true,
+    "parentRequestContinuedAfterNestedCancellation": true,
+    "parentChildAndNestedHistoriesPersistedSeparately": true,
+    "inactiveThreadErrorAppearedOnReturn": true,
+    "olderCompletionPreservedSameTextInOtherThreadBlank": true,
+    "unmountAbortedBothRemainingRequests": true
+  },
+  "checks": {
+    "packageTestsPassed": 23,
+    "typescriptNoEmitPassed": true,
+    "serverProviderConcurrencyCapCovered": 4,
+    "liveProviderRequests": 0
+  },
+  "sourceSha256": {
+    "app/page.tsx": "8f5ab6456f13266bba28c45c880c1f096c6da9139c578fa198e7c0bdd4a35e0e",
+    "test/continuation.test.mjs": "83a0dd3a222042794e8df9f56f7010050e28d39e50bbf33dad89bc373eee062f",
+    "app/agent-request.ts": "3ebd20f9798ff7289e012b680a9df4f70e58f4bf3438dd5aae9df46e89b7aae8",
+    "app/api/agent/route.ts": "cb18ab619af8c1f61ea3a64f0045a5b1cbec8c60a77fc03cc51b8f1732ee8271",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "storage": {
+    "preflightFreeGiB": 13.2,
+    "requiredGiB": 30,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scope": "Installed dependencies, in-memory fixtures, and a no-emit TypeScript check."
+  },
+  "remainingVerification": ["Concurrent branch requests from a native browser through a listening Next.js server"]
+}

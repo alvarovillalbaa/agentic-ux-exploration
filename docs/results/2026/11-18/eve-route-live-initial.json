@@ -1,0 +1,184 @@
+{
+  "eveVersion": "1.0.2",
+  "model": "google/gemini-2.5-flash",
+  "mockRun": false,
+  "routes": [
+    {
+      "kind": "feedforward",
+      "status": 200,
+      "body": {
+        "text": "I will cover the inclusion of the workshop's name and exact start time, and how I will leave a clear placeholder for the room name. I am assuming a welcoming and enthusiastic tone; please correct me if a more formal or neutral tone is preferred."
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually."
+        }
+      ],
+      "sessionId": "22189da2-f86f-4186-ad90-11b18c383fe8",
+      "nativeEveEvents": [
+        "delivery.admitted",
+        "delivery.consumed",
+        "session.started",
+        "turn.started",
+        "model.requested",
+        "model.started",
+        "content.completed",
+        "model.settled",
+        "usage.recorded",
+        "turn.settled",
+        "delivery.settled"
+      ]
+    },
+    {
+      "kind": "blank",
+      "status": 200,
+      "body": {
+        "text": "Welcome to the Cedar Workshop, starting promptly at 18:30 in [[USER DETAIL]]. We're excited to have you join us for this session."
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually."
+        }
+      ],
+      "sessionId": "7d78afc9-70eb-4ce6-847d-4c8b2f27e2b4",
+      "nativeEveEvents": [
+        "delivery.admitted",
+        "delivery.consumed",
+        "session.started",
+        "turn.started",
+        "model.requested",
+        "model.started",
+        "content.completed",
+        "model.settled",
+        "usage.recorded",
+        "turn.settled",
+        "delivery.settled"
+      ]
+    },
+    {
+      "kind": "reply",
+      "status": 200,
+      "body": {
+        "text": "Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session. Please wait at the blue mat and check in individually."
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually.\nAdditional constraint: Room Juniper\nContinue the draft with my detail: Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session."
+        }
+      ],
+      "sessionId": "a31086e0-1f0b-4113-b2d7-44c0d533b655",
+      "nativeEveEvents": [
+        "delivery.admitted",
+        "delivery.consumed",
+        "session.started",
+        "turn.started",
+        "model.requested",
+        "model.started",
+        "content.completed",
+        "model.settled",
+        "usage.recorded",
+        "turn.settled",
+        "delivery.settled"
+      ]
+    },
+    {
+      "kind": "continue",
+      "status": 200,
+      "body": {
+        "text": "Once checked in, please find a comfortable seat as we prepare to dive into today's activities shortly. We anticipate an engaging and interactive session, designed to provide valuable insights into our latest initiatives and collaborative opportunities."
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually.\nAdditional constraint: Room Juniper\nContinue the draft with my detail: Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session."
+        },
+        {
+          "role": "assistant",
+          "content": "Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session. Please wait at the blue mat and check in individually."
+        }
+      ],
+      "sessionId": "7344cd0b-9296-4863-ad42-b088080e6cc6",
+      "nativeEveEvents": [
+        "delivery.admitted",
+        "delivery.consumed",
+        "session.started",
+        "turn.started",
+        "model.requested",
+        "model.started",
+        "content.completed",
+        "model.settled",
+        "usage.recorded",
+        "turn.settled",
+        "delivery.settled"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "ordinal": 1,
+      "kind": "feedforward",
+      "model": "google/gemini-2.5-flash",
+      "sessionId": "22189da2-f86f-4186-ad90-11b18c383fe8",
+      "status": 200,
+      "requestSha256": "5eb145b383b42373a11bfe929df24ae430dea78b41bd48eb8804dfba5771b1ec",
+      "responseSha256": "b593492e7e3f869926175a11f4788eed889ff71ae73d6ee5f6eafed8bf6ab673",
+      "generationId": "gen_01M7QEKA2EK44DNZ9QVD9XVETQ",
+      "inputTokens": 273,
+      "outputTokens": 244,
+      "gatewayCostNanoUsd": 691900,
+      "providerTextSha256": "c7eb282398f364275a531fa47279621b7309fdb010eed7b552fd87a8b50580d7"
+    },
+    {
+      "ordinal": 2,
+      "kind": "blank",
+      "model": "google/gemini-2.5-flash",
+      "sessionId": "7d78afc9-70eb-4ce6-847d-4c8b2f27e2b4",
+      "status": 200,
+      "requestSha256": "fad89b7ddd434bb8819ae4788bdd7545751a648e9fbb6cae69b3d205eae9c9a4",
+      "responseSha256": "7e36e8871cd37ed413d8b5da1ba0fac37097c6f64eb51261f25400d5de418eb9",
+      "generationId": "gen_01M7QEKCA5AXZE1FBJ53KYMB8B",
+      "inputTokens": 293,
+      "outputTokens": 270,
+      "gatewayCostNanoUsd": 762900,
+      "providerTextSha256": "e4c6bd772103ea56512e7431a21a360ea19f868c98b46990a0d2ab7980d6dcb2"
+    },
+    {
+      "ordinal": 3,
+      "kind": "reply",
+      "model": "google/gemini-2.5-flash",
+      "sessionId": "a31086e0-1f0b-4113-b2d7-44c0d533b655",
+      "status": 200,
+      "requestSha256": "61c108968432a33c5b0af326939cb925188a250c48b98eb2e1cfff025684b850",
+      "responseSha256": "ca8bfe2acf4e28dec9f20c2e48560e5219da72968667fc8d17a1f9b14495f83b",
+      "generationId": "gen_01M7QEKFF3C0650DFPTDBS34X8",
+      "inputTokens": 290,
+      "outputTokens": 150,
+      "gatewayCostNanoUsd": 462000,
+      "providerTextSha256": "626950e69e122b3f40b64fb7936a94a9aa3dbf63fa815678eb0029d2981ea43c"
+    },
+    {
+      "ordinal": 4,
+      "kind": "continue",
+      "model": "google/gemini-2.5-flash",
+      "sessionId": "7344cd0b-9296-4863-ad42-b088080e6cc6",
+      "status": 200,
+      "requestSha256": "2b1882200bf037efe470a4b5772d92dad25e4d060370c2e1a1710bf07a76b7bf",
+      "responseSha256": "10fae80e985b8c00a2f42d4ea1e44a3173968958fac85e227cc993580aed60fb",
+      "generationId": "gen_01M7QEKHE67SPFC738HX50J6C2",
+      "inputTokens": 344,
+      "outputTokens": 184,
+      "gatewayCostNanoUsd": 563200,
+      "providerTextSha256": "8612fc748dd9696dd7d3319385901c85f22671eb7f7bc68f3984cbcd7ffc3919"
+    }
+  ],
+  "capturedProviderRequests": 4,
+  "sessionAdapter": "in-process Eve client delivery bridge",
+  "approvalResult": null,
+  "error": {
+    "name": "AssertionError",
+    "message": "The input did not match the regular expression /blue mat/i. Input:\n\n\"Once checked in, please find a comfortable seat as we prepare to dive into today's activities shortly. We anticipate an engaging and interactive session, designed to provide valuable insights"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "gen-3660-turn-lab-background-review-v1",
+  "project": "Turn Lab",
+  "date": "2026-11-18",
+  "scope": "Transpiled approval component with virtual timers and separate cookie jars using the actual Next.js route adapters over in-memory HTTP.",
+  "before": {
+    "knownPendingReviews": 3,
+    "savedDraftsAfterExternalDecisionAndPoll": 0
+  },
+  "after": {
+    "knownPendingReviewsAtMount": 3,
+    "separateReviewerApproved": true,
+    "anotherPendingReviewCancelled": true,
+    "exactApprovedDraftSaved": true,
+    "savedDraftsAfterSubsequentPoll": 1,
+    "cancelledReviewRemovedFromPendingAndStorage": true,
+    "firstReviewCardStayedOpenAndPending": true,
+    "subsequentPollReadOnlyCurrentReview": true,
+    "backgroundReadsUsedRequesterCookieWithoutReviewToken": true,
+    "timersReleasedOnUnmount": true
+  },
+  "sourceSha256": {
+    "app/approvals.tsx": "9dfc720e39f84892e6e76cccefc4848bca730aaa407d704c9bc456e678581ad7",
+    "app/reviewed-drafts.ts": "8808e4150d53ad6d478c4e0759247ed7201c16e821e5f319d0c680d3edf9a11e",
+    "app/api/approval/route.ts": "bcbb1a55ed527a84c9d06e211542ecbf3dc7faeab1c7272bce7f563b1a18598e",
+    "app/api/approval/state.ts": "b40aeb3cddcac31455c93c263d75bfe57c873d84ca56d4da1aaba4f41fa6dfa8",
+    "test/approval.test.mjs": "4beb4656e9aaab03eefd5d692acc83f28e33a6997f6aa8df42e6057668d2926d"
+  },
+  "checks": {
+    "packageTestsPassed": 17,
+    "targetedTypeScriptPassed": true,
+    "providerRequests": 0,
+    "listeningSockets": 0
+  },
+  "storage": {
+    "freeGiBAtPreflight": 19.5,
+    "requiredGiBAtPreflight": 30.0,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scope": "In-memory test requests, timers, storage maps, and this verification receipt."
+  },
+  "remainingVerification": ["Native browser-to-Next.js approval on a listening server", "Hosted Eve callbacks"]
+}

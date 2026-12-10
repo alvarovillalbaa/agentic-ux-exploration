@@ -1,0 +1,59 @@
+{
+  "schema": "gen-3660-turn-lab-long-branch-v1",
+  "date": "2026-11-18",
+  "sourceSha256": {
+    "app/agent-request.ts": "65c61f514af2f1ebf18456408b8f113dcc448bcf58f9143f321ba8fa9892e4e4",
+    "app/page.tsx": "0003610abc45f941faa946567e2059acfc12cc335c8db03d9e49b03a20671439",
+    "app/api/agent/route.ts": "03b69605e53f945beec620ebda928a506ce900d061ab54335602bcba69f9ea69",
+    "app/approvals.tsx": "a2a0e11da7017d5f1b83fcf1051925e55386c39b0a1c50cc05df063fe03e3838",
+    "app/reviewed-drafts.ts": "bcd1f0753f3dd57a148adc7363e80af0e4ccc9f79e8e7c9b5b47d7b27afb03d3",
+    "app/style.css": "2b05e0193a086d3c358ca48779f5852c802dce493b2aa180ef288cf2d80cb010",
+    "components/ui/button.tsx": "830ffb513cf813401ce0be042d73b3bd026d4e83a3177eff96bf3e03a3288fca",
+    "components/ai-elements/message.tsx": "fb0ba62e7788dd84e435e34669f0ddd92d7e8e1d23c08570cc3bf043f16a60d6",
+    "test/agent.test.mjs": "5816a275de087ed6502a5689a881972d05731c54a3c77860cb535dabb0217a8b",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "route": {
+    "totalMessages": 61,
+    "unboundedStatus": 400,
+    "unboundedProviderRequests": 0,
+    "includedMessages": 50,
+    "boundedStatus": 200,
+    "providerTransport": "Installed Eve client with an in-process simulated peer",
+    "utf8LimitVerified": 64000
+  },
+  "safari": {
+    "fixtureSha256": "9422f52abb70441691bbb25ef246150de9f31d5f8976e2797fcfd9bbee25796d",
+    "fixtureEntrySha256": "a4041c599783a2ed6f40ca0399741b676bdb350ff0d4c0964d259b6120456d6c",
+    "fixture": "Bundled React app with scripted API replies and isolated in-memory storage",
+    "fixtureBytes": 216319,
+    "initialMessageCount": 60,
+    "requestContext": {
+      "available": 61,
+      "included": 50
+    },
+    "fullThreadAfterReply": 62,
+    "earlierExcerptOutsideRequestRejected": true,
+    "unusedRecentExcerptAccepted": true,
+    "finalThreadSize": 63,
+    "scriptedRequests": 3,
+    "networkRequests": 0,
+    "tabClosed": true
+  },
+  "automatedVerification": {
+    "packageTestsPassed": 12,
+    "providerKeysUnset": true,
+    "typescriptCheckPassed": true
+  },
+  "storage": {
+    "freeGiB": 15.7,
+    "requiredGiB": 34.0,
+    "standingException": "../lab/docs/runbooks/lab-storage-exceptions.md",
+    "scratchBytesBeforeRemoval": 221558,
+    "scratchRemoved": true
+  },
+  "remainingVerification": [
+    "Browser-to-Next.js HTTP",
+    "Approved hosted Eve callbacks"
+  ]
+}

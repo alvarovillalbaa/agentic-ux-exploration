@@ -1,0 +1,101 @@
+{
+  "schema": "turn-lab-eve-draft-approval-verification-v1",
+  "scope": "Actual Turn Lab request handler and built Eve session, stream, and Workflow routes with scripted Gateway model replies. Separate component verification used a mocked browser response.",
+  "runtime": {
+    "node": "26.8.2",
+    "eve": "1.0.2",
+    "model": "google/gemini-4-hydrogen",
+    "preset": "node-middleware"
+  },
+  "checks": {
+    "turnLabPassed": 30,
+    "multiAgentArchitecturesPassed": 29,
+    "failed": 0,
+    "typeCheckExitCode": 0
+  },
+  "toolDecisions": [
+    {
+      "kind": "reply",
+      "approved": true,
+      "savedExactDraft": true,
+      "retriedWithoutAnotherModelStep": true,
+      "conflictingDecisionRejected": true
+    },
+    {
+      "kind": "interactive",
+      "approved": false,
+      "savedExactDraft": false,
+      "retriedWithoutAnotherModelStep": true,
+      "conflictingDecisionRejected": true
+    }
+  ],
+  "exactApprovedTextIncludedTrailingSpace": true,
+  "researchActorKeptItsToolAllocation": true,
+  "draftedBlankAndContinuationRegression": [
+    {
+      "kind": "continue",
+      "status": 200
+    },
+    {
+      "kind": "continue",
+      "status": 422
+    },
+    {
+      "kind": "blank",
+      "status": 200
+    },
+    {
+      "kind": "blank",
+      "status": 422
+    }
+  ],
+  "modelSteps": [
+    "eve__skill",
+    "read_evidence",
+    "eve__reply",
+    "turn-lab-continue",
+    "turn-lab-continue",
+    "turn-lab-blank",
+    "turn-lab-blank",
+    "request-draft-approval",
+    "resume-approved-draft",
+    "request-draft-approval",
+    "resume-declined-draft"
+  ],
+  "routeCounts": {
+    "GET /eve/v1/health 200": 1,
+    "HEAD /.well-known/workflow/v1/flow 200": 1,
+    "POST /eve/v1/session 401": 1,
+    "POST /eve/v1/session 202": 7,
+    "POST /.well-known/workflow/v1/flow 200": 14,
+    "GET /eve/v1/session/:sessionId/stream 200": 10,
+    "POST /eve/v1/session/:sessionId 202": 2,
+    "POST /.well-known/workflow/v1/flow unobserved": 1
+  },
+  "testCoverage": {
+    "approvedResumeInSameTurn": true,
+    "declinedResumeInSameTurn": true,
+    "reopenedConversationRetriedSameDecision": true
+  },
+  "attemptedUnexpectedFetches": 0,
+  "externalModelRequests": 0,
+  "sourceSha256": {
+    "multi-agent-architectures/agent/tools/save_workspace_draft.ts": "28d2809dabb974d374926e82f7e9353e744165fd6df48ea47558a8a93076621d",
+    "multi-agent-architectures/agent/agent.ts": "b36fe57229db4289ca5115fb362cf56d9ddeb9eb3a610d44a89b59046e196000",
+    "multi-agent-architectures/bin/verify-eve-callback.mjs": "7c28b497b05375dfb2f1a7f02b31a199d076c8a4b0d50e75f08df469953c0179",
+    "multi-agent-architectures/README.md": "51df334ead22293b4b48e5ceeef8186ecfc08eaa71bd950f1d3797f81d955a45",
+    "agentic-ux-exploration/app/api/agent/route.ts": "9cac64ad623658f9fa846f074ec0b0b6e4c2f14ebe3c954f9472462534a9e646",
+    "agentic-ux-exploration/test/continuation.test.mjs": "ddfa768a14294db78c1ba457e4cafca7652328da6d55850d4bd56b1ef18e5403",
+    "agentic-ux-exploration/README.md": "3bea2ec0e876a6a94200fbefcf8ebeea6a23ddfae79ba7f7592aae893ef6fab5"
+  },
+  "compiledInputsCompared": 21,
+  "builtOutputSha256": "1ad9683ed1aa4a099ebb7561de7a527935d671cdfa24a6241b59f364d179a60c",
+  "disposableKiB": 18604,
+  "disposableBuildRemoved": true,
+  "storage": {
+    "freeGiBBeforeRun": 15.6,
+    "requiredGiBIncludingReserve": 32,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md"
+  },
+  "remainingVerification": "Deploy or connect the current shared Eve build to an approved endpoint and run the workflow against the designated live model."
+}

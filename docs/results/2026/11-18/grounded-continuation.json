@@ -1,0 +1,166 @@
+{
+  "workItem": "GEN-3660",
+  "plan": {
+    "workItem": "GEN-3660",
+    "operation": "source-only continuation",
+    "models": {
+      "eve": "google/gemini-2.5-flash",
+      "openai": "gpt-6.2-sol"
+    },
+    "requestCaps": {
+      "gateway": 512,
+      "openai": 1200,
+      "maxBytes": 16000,
+      "maximumRequestsPerProvider": 1
+    },
+    "historicalMessagesSha256": "bc838fb9f6fe06cc792916f9562382a31f4c83c6126aa59191e06ccc28c7d464",
+    "messages": [
+      {
+        "role": "user",
+        "content": "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually.\nAdditional constraint: Room Juniper\nContinue the draft with my detail: Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session.",
+        "sources": [
+          "This is a fictional Cedar Workshop. Draft the opening sentence for an announcement. Use the exact start time 18:30 and keep the room unspecified until I give you its name. Save the queue instructions for a later paragraph. The approved queue rule is to wait at the blue mat and check in individually.",
+          "Room Juniper"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "Welcome to the Cedar Workshop, starting promptly at 18:30 in Room Juniper. We're excited to have you join us for this session."
+      }
+    ],
+    "sourceSha256": {
+      "app/api/agent/route.ts": "03b69605e53f945beec620ebda928a506ce900d061ab54335602bcba69f9ea69",
+      "app/page.tsx": "025d1faf17f3ed157b1c273c2a61cc492279f26a8a6658972dbcb2082c2bc390",
+      "app/style.css": "2b05e0193a086d3c358ca48779f5852c802dce493b2aa180ef288cf2d80cb010",
+      "app/api/approval/route.ts": "bcbb1a55ed527a84c9d06e211542ecbf3dc7faeab1c7272bce7f563b1a18598e",
+      "app/reviewed-drafts.ts": "bcd1f0753f3dd57a148adc7363e80af0e4ccc9f79e8e7c9b5b47d7b27afb03d3",
+      "test/agent.test.mjs": "8ba9eb71854b9396a5c6a3f8ad049317b72a9b60cddd6df570158e10a93ccac9"
+    },
+    "localHarnessSha256": "7815ab7b62cc20f468b380640ee829cf35278deb4bbb3efdd5c87b7cf809df78",
+    "eveKernelSourceSha256": "98cb632f28fe6acd1d74792952d0f76f9340f3bedec7ffc80bf9ba8005743b4c",
+    "compiledManifestSha256": "c9f563041151f37ec47c595207d78c2bbed37ca123c915e0a7c90a824c055e7f"
+  },
+  "live": {
+    "mode": "live",
+    "routes": [
+      {
+        "provider": "openai",
+        "status": 200,
+        "body": {
+          "text": "The approved queue rule is to wait at the blue mat and check in individually."
+        }
+      },
+      {
+        "provider": "eve",
+        "status": 200,
+        "body": {
+          "text": "The approved queue rule is to wait at the blue mat and check in individually."
+        }
+      }
+    ],
+    "receipts": [
+      {
+        "provider": "openai",
+        "httpStatus": 200,
+        "requestSha256": "ad7c72697ee90460ca2fe16b8af6c9d2be5775364f751da13a2e51e8f757ac63",
+        "responseSha256": "bb0beea06feb3efa633c0ce9f3882c8fc37270e43c1b2630ce5f21d086cf9b78",
+        "responseId": "resp_02100bdd65141f8b016afdbe541abc87d280d3d04805696c6d",
+        "model": "gpt-6.2-sol",
+        "inputTokens": 284,
+        "outputTokens": 20,
+        "modelOutput": "The approved queue rule is to wait at the blue mat and check in individually."
+      },
+      {
+        "provider": "gateway",
+        "httpStatus": 200,
+        "requestSha256": "43683ec5270e3e69bbd995891a886c13a0268bc50391d62b81195227a551e080",
+        "responseSha256": "d4e4ad97702acda2b2cbdd496ed78cbcf3df0f7e5bcebb9b57ee370684b1ceca",
+        "responseId": "gen_01M7QJYX6RB6DZVT5JJ6D7A45F",
+        "inputTokens": 471,
+        "outputTokens": 219,
+        "gatewayCostNanoUsd": 688800,
+        "modelOutput": "The approved queue rule is to wait at the blue mat and check in individually."
+      }
+    ],
+    "sendCounts": {
+      "openai": 1,
+      "gateway": 1
+    },
+    "eve": [
+      {
+        "types": [
+          "delivery.consumed",
+          "session.started",
+          "turn.started",
+          "model.requested",
+          "model.started",
+          "content.completed",
+          "model.settled",
+          "usage.recorded",
+          "turn.settled",
+          "delivery.settled"
+        ],
+        "usage": [
+          {
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "costUsd": 0.0006888,
+            "inputTokens": 471,
+            "outputTokens": 219
+          }
+        ],
+        "sessionId": "fd4b862d-fd5b-42d2-b419-8c133e13f7f4"
+      }
+    ],
+    "envelopeHashes": [
+      "c4ea6797333cff9a082f0f296a93f760c403d2993b0d215f158931fbfdaaa7e6"
+    ],
+    "planSha256": "a729eeca9e480f94ca7e53020fd66935938dc38212b05dd79a6d16b95e2199f8",
+    "previousReply": "For your convenience and to ensure a smooth start, please remember the queue instructions: kindly wait at the blue mat located outside Room Juniper and check in individually with our staff as you enter.",
+    "review": {
+      "differentCookieJars": true,
+      "requesterSelfApproval": 403,
+      "reviewerSawExactExcerpt": true,
+      "reviewerDecision": "applied",
+      "draftText": "The approved queue rule is to wait at the blue mat and check in individually.",
+      "savedDraftCount": 1
+    },
+    "boundary": "Actual Next.js handlers, installed Eve Client and OpenAI Agents SDK. The compiled Eve kernel ran in process. Its settled content was carried to the Eve Client by a local delivery stream. Exact provider request bytes were sent by HTTPS."
+  },
+  "offline": {
+    "historicalReplyStatus": 422,
+    "providerRequests": 0,
+    "testsPassed": 10,
+    "typeScriptPassed": true,
+    "initialUnprojectedMockBridgeStatus": 502
+  },
+  "safari": {
+    "htmlSha256": "611a8734b33d3641c0b6f022b7f7a3217f1944babe2a017f6280259c54dda010",
+    "files": {
+      "components/ui/button.tsx": "830ffb513cf813401ce0be042d73b3bd026d4e83a3177eff96bf3e03a3288fca",
+      "components/ai-elements/message.tsx": "fb0ba62e7788dd84e435e34669f0ddd92d7e8e1d23c08570cc3bf043f16a60d6",
+      "app/reviewed-drafts.ts": "bcd1f0753f3dd57a148adc7363e80af0e4ccc9f79e8e7c9b5b47d7b27afb03d3",
+      "app/approvals.tsx": "a2a0e11da7017d5f1b83fcf1051925e55386c39b0a1c50cc05df063fe03e3838",
+      "app/page.tsx": "025d1faf17f3ed157b1c273c2a61cc492279f26a8a6658972dbcb2082c2bc390"
+    },
+    "sourceOnlyFlagSent": true,
+    "exactAuthoredPromptAndFillInSent": true,
+    "assistantContentExcluded": true,
+    "displayedExcerpt": "The approved queue rule is to wait at the blue mat and check in individually.",
+    "displayedRejection": "The agent did not find an unused excerpt from your wording.",
+    "previousExcerptStillVisibleAfterRejection": true,
+    "temporaryTabClosed": true,
+    "networkRequests": 0
+  },
+  "storageGuard": {
+    "freeGiB": 15.3,
+    "requiredGiB": 34,
+    "standingLabException": true,
+    "scratchBytesBeforeTeardown": 816173,
+    "scratchRemoved": true
+  },
+  "pending": [
+    "Browser-to-Next.js HTTP verification",
+    "Hosted Eve workflow callbacks"
+  ]
+}

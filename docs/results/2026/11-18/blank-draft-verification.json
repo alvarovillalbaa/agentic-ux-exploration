@@ -1,0 +1,223 @@
+{
+  "compiledEve": {
+    "attemptedUnexpectedFetches": [],
+    "completedCapabilities": [
+      {
+        "kind": "skill",
+        "name": "reconciliation"
+      },
+      {
+        "evidenceId": "adjustment",
+        "kind": "tool",
+        "name": "read_evidence"
+      }
+    ],
+    "model": "google/gemini-4-hydrogen",
+    "modelSteps": [
+      "eve__skill",
+      "read_evidence",
+      "eve__reply",
+      "turn-lab-continue",
+      "turn-lab-continue",
+      "turn-lab-blank",
+      "turn-lab-blank"
+    ],
+    "reply": {
+      "remaining": 75
+    },
+    "routes": [
+      {
+        "method": "GET",
+        "path": "/eve/v1/health",
+        "status": 200
+      },
+      {
+        "method": "HEAD",
+        "path": "/.well-known/workflow/v1/flow",
+        "probe": "health",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/eve/v1/session",
+        "status": 401
+      },
+      {
+        "method": "POST",
+        "path": "/eve/v1/session",
+        "status": 202
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/eve/v1/session/:sessionId/stream",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/eve/v1/session/:sessionId/stream",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/eve/v1/session",
+        "status": 202
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/eve/v1/session/:sessionId/stream",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/eve/v1/session",
+        "status": 202
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/eve/v1/session/:sessionId/stream",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/eve/v1/session",
+        "status": 202
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/eve/v1/session/:sessionId/stream",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/eve/v1/session",
+        "status": 202
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow"
+      },
+      {
+        "method": "GET",
+        "path": "/eve/v1/session/:sessionId/stream",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/.well-known/workflow/v1/flow"
+      }
+    ],
+    "turnLab": [
+      {
+        "kind": "continue",
+        "status": 200
+      },
+      {
+        "kind": "continue",
+        "status": 422
+      },
+      {
+        "kind": "blank",
+        "status": 200
+      },
+      {
+        "kind": "blank",
+        "status": 422
+      }
+    ],
+    "usageRecords": 3
+  },
+  "component": {
+    "authoredContinuationSourcesPreserved": true,
+    "discardRestoresRegularSend": true,
+    "emptyAndWhitespaceSubmitBlocked": true,
+    "literalReplacementInPreviewAndRequest": true
+  },
+  "notionBriefRevision": "2026-11-18T19:22:31.692Z",
+  "proofBoundary": "Component events, provider SDK requests and Eve middleware were exercised locally using scripted replies. Browser-to-Next.js HTTP, hosted Eve callbacks and live model behavior remain unverified.",
+  "providerRequests": 0,
+  "schema": "gen-3660-turn-lab-blank-draft-verification-v1",
+  "server": {
+    "blankValidation": "Exactly one supported marker required for either provider",
+    "excludedModelFamiliesRejectedBeforeDispatch": true,
+    "openaiDefaultAndOverride": [
+      "gpt-6.2-sol",
+      "gpt-6-luna"
+    ]
+  },
+  "sourceSha256": {
+    "../multi-agent-architectures/agent/agent.ts": "b36fe57229db4289ca5115fb362cf56d9ddeb9eb3a610d44a89b59046e196000",
+    "../multi-agent-architectures/bin/verify-eve-callback.mjs": "cbac5f95a1557809fba80984eac2babc3b8c984ee73f39efdd776d537b260063",
+    "../multi-agent-architectures/package-lock.json": "94acfff055b81a482684cd4cb17aef8de5e84d049575b991f81c48bf3d71ee05",
+    "../multi-agent-architectures/src/eve-actor.mjs": "ed7d5c5c195bb7b082c8498e5d217f282bd612ebfcffb3e812deb9a764facade",
+    "app/api/agent/route.ts": "5bcce60072b27953dde5a6cfa29c8cdfeea132ffc5cc295097f1b5acff95dcac",
+    "app/page.tsx": "efeaba2b7eacb20d0de24e8846ab5940e5ea16d089b162a68ff3243851e49941",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb",
+    "test/agent.test.mjs": "2fe229178b5ddbbe2ca58bf556951b8c15ab37c0f83a77f393f992d2eeea3f7f",
+    "test/continuation.test.mjs": "d4b3caf78ab33915c7f6ad0746c3dffa5d2eb9fbd59714b8ee6a7ee24dfbd8ca"
+  },
+  "storage": {
+    "dependencyInstalls": 0,
+    "disposableBuildRemoved": true,
+    "freeGiBAtBuildPreflight": 16.4,
+    "requiredGiBAtBuildPreflight": 30.3,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "taskOwnedBytesAtTeardown": 14630943
+  },
+  "testCommand": [
+    "node",
+    "--test",
+    "--test-reporter=tap",
+    "test/agent.test.mjs",
+    "test/approval.test.mjs",
+    "test/continuation.test.mjs"
+  ],
+  "testsPassed": 19,
+  "typecheck": [
+    "./node_modules/.bin/tsc",
+    "--noEmit",
+    "--incremental",
+    "false",
+    "-p",
+    "tsconfig.json"
+  ]
+}

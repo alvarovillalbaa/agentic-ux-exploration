@@ -1,0 +1,50 @@
+{
+  "schema": "gen-3660-turn-lab-branch-drafts-v1",
+  "scope": "Current Next.js page in sandboxed Chrome over loopback. Browser interception supplied fictional replies and recorded the outgoing chat request bodies.",
+  "nextVersion": "16.2.9",
+  "regressionsBeforeFix": {
+    "editedTimingAfterBranchSwitch": "Reset to inferred value",
+    "inlineDetailAfterBranchSwitch": "Cleared"
+  },
+  "packageTestsPassed": 28,
+  "typeCheckExitCode": 0,
+  "nativeChecks": {
+    "browserVersion": "157.0.8103.79",
+    "sandbox": true,
+    "desktopViewport": 1280,
+    "mobileViewport": 390,
+    "desktop": true,
+    "mobile": true,
+    "interceptedReplyRequests": 5,
+    "pageErrors": 0,
+    "externalProviderRequests": 0,
+    "separateTimingEditsRestored": true,
+    "hiddenSlidePreservedTiming": true,
+    "changingInferredTimeResetOverride": true,
+    "restoredTimingSentInRequest": true,
+    "separateBlankDraftsRestored": true,
+    "parentCompletedInBackground": true,
+    "childDraftIntactAfterParentCompletion": true,
+    "literalDetailPreserved": true
+  },
+  "sourceSha256": {
+    "app/page.tsx": "ce4e60f80953321656951b93dda65d4377e7dd3b96696b891dc2e4073279db67",
+    "test/continuation.test.mjs": "a12bf2355f8f7d6c49525eb3e29cb4867a9bf60ffc63fb021eab01d0e8444131",
+    "app/agent-request.ts": "3ebd20f9798ff7289e012b680a9df4f70e58f4bf3438dd5aae9df46e89b7aae8",
+    "app/composer-intent.ts": "6268aa8f3ecd46a1acb35cb71b3971fb9c574c9adcbeafc9d744a651c381216b",
+    "app/style.css": "31d31b58e6962949aab3ba4442817fda0cda95f0e02e6a79df2315f26a9bb023",
+    "package-lock.json": "a4e82f398fc812d7e9be7d96201a4f93e40682cbb79ffe27a152b2c6a0af91bb"
+  },
+  "temporaryHarnessSha256": "32c21a4c545197efdf5c9e4a2e94eb7b8eac4c146eff132877bdfca1143551cd",
+  "storage": {
+    "preflightFreeGiB": 13.7,
+    "preflightRequiredGiB": 32,
+    "disposableCopyBeforeTeardownKiB": 51308,
+    "standingException": "../../../../../lab/docs/runbooks/lab-storage-exceptions.md",
+    "disposableCopyRemoved": true,
+    "loopbackListenerClosed": true
+  },
+  "remainingVerification": [
+    "Hosted Eve on an approved endpoint"
+  ]
+}
