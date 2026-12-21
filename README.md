@@ -1,5 +1,11 @@
 # Turn Lab
 
+## Personal site integration
+
+The target for the browser experience is the personal website at `/turn-lab`. The integration is staged for review. The site uses the same interaction patterns with scripted browser replies. Live OpenAI and Eve requests, approval links and provider credentials stay in the separately runnable local package.
+
+The migration carries `app/page.tsx` into `experiments/turn-lab/app/lab.tsx`, with the standalone entry point retained alongside it. The site entry point selects the demo explicitly. Verify a dynamic prompt, inline detail, revision, branch, reload, continuation and human review before switching traffic. Confirm that the public route makes no provider or approval requests. Run `node --test test/*.test.mjs` inside the local package to check the live-mode contracts. Existing browser state stays on its original origin.
+
 Turn Lab is a chat carousel for agent interaction patterns. Use the side arrows to switch between the combined conversation, intra-turn interaction, dynamic prompts, scroll continuation, branching, human review, and prompt revision. The toolbar names the current exploration. Chat threads persist in browser storage. [Reference review and verification](docs/results/2026/11-18/native-chat-interactions.md)
 
 ```sh
