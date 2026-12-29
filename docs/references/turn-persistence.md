@@ -71,7 +71,7 @@ draft record and branch ID. This lets the reader identify an older draft
 even when session writes fail before the first reload on the new version.
 Separate tabs can still overwrite shared history if they edit from
 different snapshots.
-[Reload verification](../../../lab/docs/results/2026/11-21/turn-stale-session-draft.md)
+[Reload verification (archive)](../../SOURCES.md#archive-lab-docs-results-2026-11-21-turn-stale-session-draft-md)
 
 ## Reproduce the ordering check
 
@@ -89,4 +89,4 @@ survive reload and that the real route can recover a save or decline
 whose successful response was lost. The stale-draft test independently
 checks both the saved ID and the legacy fingerprint while session writes
 keep failing through two reloads.
-[Storage ordering verification](../../../lab/docs/results/2026/11-20/turn-storage-ordering.md) · [Rejected-write verification](../../../lab/docs/results/2026/11-21/turn-storage-write-failure.md)
+[Storage ordering verification (archive)](../../SOURCES.md#archive-lab-docs-results-2026-11-20-turn-storage-ordering-md) · [Rejected-write verification (archive)](../../SOURCES.md#archive-lab-docs-results-2026-11-21-turn-storage-write-failure-md)

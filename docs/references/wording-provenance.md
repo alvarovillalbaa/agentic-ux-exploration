@@ -47,4 +47,4 @@ node --test --test-name-pattern 'a revised assistant excerpt|Use my wording acce
 The component fixture follows Branch, Revise, reload, Send, and Continue.
 It reads the actual serialized requests. The callback fixture checks the
 same source boundary at Eve's compiled workflow and Gateway request.
-[Compiled callback recipe](../../../multi-agent-architectures/README.md#verify-compiled-callbacks) · [Lab verification record](../../../lab/docs/results/2026/11-20/turn-wording-provenance.md)
+[Compiled callback recipe](https://github.com/alvarovillalbaa/multi-agent-architectures/blob/bd60977c6873dd5c5c7a69b87a8a490220cbcd14/README.md#verify-compiled-callbacks) · [Lab verification record (archive)](../../SOURCES.md#archive-lab-docs-results-2026-11-20-turn-wording-provenance-md)
