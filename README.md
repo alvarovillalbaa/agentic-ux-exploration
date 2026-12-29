@@ -2,9 +2,9 @@
 
 ## Personal site integration
 
-The target for the browser experience is the personal website at `/turn-lab`. The integration is staged for review. The site uses the same interaction patterns with scripted browser replies. Live OpenAI and Eve requests, approval links and provider credentials stay in the separately runnable local package.
+The [portfolio integration](https://github.com/alvarovillalbaa/avillalba/blob/674d9e7b675830e0f631bf1c51be20ae8e323f97/experiments/turn-lab/README.md) at `/turn-lab` has its own [text-only handler](https://github.com/alvarovillalbaa/avillalba/blob/674d9e7b675830e0f631bf1c51be20ae8e323f97/portfolio_chat/turn_lab.py). The site sends visitor-initiated requests and keeps approval choices on the page. That code lives in the portfolio repository. Its presence does not verify a deployment.
 
-The migration carries `app/page.tsx` into `experiments/turn-lab/app/lab.tsx`, with the standalone entry point retained alongside it. The site entry point selects the demo explicitly. Verify a dynamic prompt, inline detail, revision, branch, reload, continuation and human review before switching traffic. Confirm that the public route makes no provider or approval requests. Run `node --test test/*.test.mjs` inside the local package to check the live-mode contracts. Existing browser state stays on its original origin.
+This standalone package retains its own providers, draft previews and review links. Run `node --test test/*.test.mjs` here for the local contracts. Check the [site tests](https://github.com/alvarovillalbaa/avillalba/blob/674d9e7b675830e0f631bf1c51be20ae8e323f97/tests/turn-lab.node.mjs) separately when changing that integration. Keep credentials and review links private.
 
 Turn Lab is a chat carousel for agent interaction patterns. Use the side arrows to switch between the combined conversation, intra-turn interaction, dynamic prompts, scroll continuation, branching, human review, and prompt revision. The toolbar names the current exploration. Chat threads persist in browser storage. [Reference review and verification](docs/results/2026/11-18/native-chat-interactions.md)
 

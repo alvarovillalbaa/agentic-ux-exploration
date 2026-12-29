@@ -2,6 +2,8 @@
 
 The [persistence note](docs/references/turn-persistence.md) and [wording provenance](docs/references/wording-provenance.md) document how the [composer](app/page.tsx) handles a turn. Compare the [scripted interaction record](docs/results/2026/11-19/combined-feedforward-verification.md) with the [branch reload evidence](docs/results/2026/11-19/branch-tab-reload-verification.json).
 
+For the portfolio, use the [site integration guide](https://github.com/alvarovillalbaa/avillalba/blob/674d9e7b675830e0f631bf1c51be20ae8e323f97/docs/site-integrations.md#turn-lab) and [handler](https://github.com/alvarovillalbaa/avillalba/blob/674d9e7b675830e0f631bf1c51be20ae8e323f97/portfolio_chat/turn_lab.py) at the same revision. The site owns that route. Local fixtures in this repository only describe the standalone package.
+
 ## How to locate an archived record
 
 Links marked “archive” point here. The following 7 paths are relative to their named project. They were located in the original workspaces on 29 December 2026. Presence alone does not establish that the copy matches a historical run. The records remain outside this GitHub snapshot.
